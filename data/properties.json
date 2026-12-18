@@ -1,0 +1,482 @@
+[
+ {
+  "id": "1",
+  "slug": "modern-hillside-villa",
+  "title": "Modern Hillside Villa",
+  "type": "home",
+  "status": "for_sale",
+  "price": 85000000,
+  "currency": "NPR",
+  "location": {
+   "address": "100 Bishal Nagar Marg",
+   "city": "Kathmandu",
+   "state": "Bagmati"
+  },
+  "lat": 27.7172,
+  "lng": 85.324,
+  "area": 3200,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "year": 1995,
+  "description": "Modern Hillside Villa in Kathmandu offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Parking",
+   "Garden",
+   "24/7 water",
+   "Solar backup",
+   "Balcony",
+   "Earthquake-resistant"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-11-29T18:30:00.000Z"
+ },
+ {
+  "id": "2",
+  "slug": "baluwatar-luxury-apartment",
+  "title": "Baluwatar Luxury Apartment",
+  "type": "apartment",
+  "status": "for_rent",
+  "price": 95000,
+  "currency": "NPR",
+  "location": {
+   "address": "137 Baluwatar Marg",
+   "city": "Kathmandu",
+   "state": "Bagmati"
+  },
+  "lat": 27.7212,
+  "lng": 85.328,
+  "area": 1100,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "year": 1997,
+  "description": "Baluwatar Luxury Apartment in Kathmandu offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Elevator",
+   "Gym",
+   "Rooftop terrace",
+   "In-unit laundry",
+   "Secure entry",
+   "Parking"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-11-23T18:30:00.000Z"
+ },
+ {
+  "id": "3",
+  "slug": "lakeview-family-home",
+  "title": "Lakeview Family Home",
+  "type": "home",
+  "status": "for_sale",
+  "price": 42500000,
+  "currency": "NPR",
+  "location": {
+   "address": "174 Lake Side Marg",
+   "city": "Pokhara",
+   "state": "Gandaki"
+  },
+  "lat": 28.2176,
+  "lng": 83.9936,
+  "area": 2400,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "year": 1999,
+  "description": "Lakeview Family Home in Pokhara offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Parking",
+   "Garden",
+   "24/7 water",
+   "Solar backup",
+   "Balcony",
+   "Earthquake-resistant"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-11-17T18:30:00.000Z"
+ },
+ {
+  "id": "4",
+  "slug": "new-road-retail-space",
+  "title": "New Road Retail Space",
+  "type": "commercial",
+  "status": "for_sale",
+  "price": 65000000,
+  "currency": "NPR",
+  "location": {
+   "address": "211 New Road Marg",
+   "city": "Bhaktapur",
+   "state": "Bagmati"
+  },
+  "lat": 27.684,
+  "lng": 85.4418,
+  "area": 4200,
+  "bedrooms": 0,
+  "bathrooms": 2,
+  "year": 2001,
+  "description": "New Road Retail Space in Bhaktapur offers practical space in a busy, accessible location. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Main road frontage",
+   "Loading access",
+   "High-speed fiber",
+   "Parking",
+   "24/7 access",
+   "Backup power"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-11-11T18:30:00.000Z"
+ },
+ {
+  "id": "5",
+  "slug": "chobhar-buildable-plot",
+  "title": "Chobhar Buildable Plot",
+  "type": "land",
+  "status": "for_sale",
+  "price": 38000000,
+  "currency": "NPR",
+  "location": {
+   "address": "248 Chobhar Marg",
+   "city": "Lalitpur",
+   "state": "Bagmati"
+  },
+  "lat": 27.6748,
+  "lng": 85.3407,
+  "area": 435600,
+  "bedrooms": 0,
+  "bathrooms": 0,
+  "year": 0,
+  "description": "Chobhar Buildable Plot in Lalitpur offers a build-ready parcel with clear ownership documentation. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Road access",
+   "Utilities nearby",
+   "Level terrain",
+   "Survey on file",
+   "Clear title",
+   "Approved zoning"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-11-05T18:30:00.000Z"
+ },
+ {
+  "id": "6",
+  "slug": "lakeside-premium-apartment",
+  "title": "Lakeside Premium Apartment",
+  "type": "apartment",
+  "status": "for_sale",
+  "price": 36000000,
+  "currency": "NPR",
+  "location": {
+   "address": "285 Pulchowk Marg",
+   "city": "Pokhara",
+   "state": "Gandaki"
+  },
+  "lat": 28.2296,
+  "lng": 84.0056,
+  "area": 1300,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "year": 2005,
+  "description": "Lakeside Premium Apartment in Pokhara offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Elevator",
+   "Gym",
+   "Rooftop terrace",
+   "In-unit laundry",
+   "Secure entry",
+   "Parking"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": true,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-10-30T18:30:00.000Z"
+ },
+ {
+  "id": "7",
+  "slug": "green-valley-residence",
+  "title": "Green Valley Residence",
+  "type": "home",
+  "status": "sold",
+  "price": 72000000,
+  "currency": "NPR",
+  "location": {
+   "address": "322 Budhanilkantha Marg",
+   "city": "Kathmandu",
+   "state": "Bagmati"
+  },
+  "lat": 27.7412,
+  "lng": 85.348,
+  "area": 2900,
+  "bedrooms": 4,
+  "bathrooms": 3,
+  "year": 2007,
+  "description": "Green Valley Residence in Kathmandu offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Parking",
+   "Garden",
+   "24/7 water",
+   "Solar backup",
+   "Balcony",
+   "Earthquake-resistant"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-10-24T18:30:00.000Z"
+ },
+ {
+  "id": "8",
+  "slug": "pulchowk-studio-apartment",
+  "title": "Pulchowk Studio Apartment",
+  "type": "apartment",
+  "status": "for_rent",
+  "price": 45000,
+  "currency": "NPR",
+  "location": {
+   "address": "359 Balkumari Marg",
+   "city": "Lalitpur",
+   "state": "Bagmati"
+  },
+  "lat": 27.6868,
+  "lng": 85.3527,
+  "area": 520,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "year": 2009,
+  "description": "Pulchowk Studio Apartment in Lalitpur offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Elevator",
+   "Gym",
+   "Rooftop terrace",
+   "In-unit laundry",
+   "Secure entry",
+   "Parking"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-10-18T18:30:00.000Z"
+ },
+ {
+  "id": "9",
+  "slug": "butwal-office-suite",
+  "title": "Butwal Office Suite",
+  "type": "commercial",
+  "status": "for_rent",
+  "price": 120000,
+  "currency": "NPR",
+  "location": {
+   "address": "396 Bishal Nagar Marg",
+   "city": "Butwal",
+   "state": "Lumbini"
+  },
+  "lat": 27.7326,
+  "lng": 83.4804,
+  "area": 2800,
+  "bedrooms": 0,
+  "bathrooms": 2,
+  "year": 2011,
+  "description": "Butwal Office Suite in Butwal offers practical space in a busy, accessible location. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Main road frontage",
+   "Loading access",
+   "High-speed fiber",
+   "Parking",
+   "24/7 access",
+   "Backup power"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-10-12T18:30:00.000Z"
+ },
+ {
+  "id": "10",
+  "slug": "dharan-corner-plot",
+  "title": "Dharan Corner Plot",
+  "type": "land",
+  "status": "for_sale",
+  "price": 22000000,
+  "currency": "NPR",
+  "location": {
+   "address": "433 Baluwatar Marg",
+   "city": "Dharan",
+   "state": "Koshi"
+  },
+  "lat": 26.8503,
+  "lng": 87.3196,
+  "area": 9800,
+  "bedrooms": 0,
+  "bathrooms": 0,
+  "year": 0,
+  "description": "Dharan Corner Plot in Dharan offers a build-ready parcel with clear ownership documentation. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Road access",
+   "Utilities nearby",
+   "Level terrain",
+   "Survey on file",
+   "Clear title",
+   "Approved zoning"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1416331108676-a22ccb276e35?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-10-06T18:30:00.000Z"
+ },
+ {
+  "id": "11",
+  "slug": "bhaktapur-garden-townhouse",
+  "title": "Bhaktapur Garden Townhouse",
+  "type": "home",
+  "status": "for_sale",
+  "price": 39500000,
+  "currency": "NPR",
+  "location": {
+   "address": "470 Lake Side Marg",
+   "city": "Bhaktapur",
+   "state": "Bagmati"
+  },
+  "lat": 27.712,
+  "lng": 85.4698,
+  "area": 1850,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "year": 2015,
+  "description": "Bhaktapur Garden Townhouse in Bhaktapur offers comfortable living close to schools, markets and local transport. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Parking",
+   "Garden",
+   "24/7 water",
+   "Solar backup",
+   "Balcony",
+   "Earthquake-resistant"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-09-30T18:30:00.000Z"
+ },
+ {
+  "id": "12",
+  "slug": "ring-road-commercial-warehouse",
+  "title": "Ring Road Commercial Warehouse",
+  "type": "commercial",
+  "status": "sold",
+  "price": 145000000,
+  "currency": "NPR",
+  "location": {
+   "address": "507 New Road Marg",
+   "city": "Kathmandu",
+   "state": "Bagmati"
+  },
+  "lat": 27.7612,
+  "lng": 85.368,
+  "area": 12000,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "year": 2017,
+  "description": "Ring Road Commercial Warehouse in Kathmandu offers practical space in a busy, accessible location. Aarav can arrange a private viewing and help review the land or property documents.",
+  "amenities": [
+   "Main road frontage",
+   "Loading access",
+   "High-speed fiber",
+   "Parking",
+   "24/7 access",
+   "Backup power"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80&auto=format&fit=crop",
+   "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80&auto=format&fit=crop"
+  ],
+  "featured": false,
+  "agent": {
+   "name": "Aarav Sharma",
+   "phone": "+977 980-1234567"
+  },
+  "createdAt": "2026-09-24T18:30:00.000Z"
+ }
+]

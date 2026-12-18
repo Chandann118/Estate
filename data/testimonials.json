@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1",
+  "name": "Priya Sharma",
+  "role": "First-time buyer, Kathmandu",
+  "quote": "Aarav explained every step clearly and helped us find a home near our children’s school within budget.",
+  "rating": 5
+ },
+ {
+  "id": "2",
+  "name": "Bikash Gurung",
+  "role": "Seller, Pokhara",
+  "quote": "The valuation was accurate, the photos were excellent, and we received strong interest within a week.",
+  "rating": 5
+ },
+ {
+  "id": "3",
+  "name": "Samiksha Rana",
+  "role": "Commercial investor, Lalitpur",
+  "quote": "Clear numbers, careful due diligence and no pressure. I trust the team’s read of the local market.",
+  "rating": 4
+ }
+]
